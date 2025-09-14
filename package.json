@@ -1,0 +1,14 @@
+{
+  "name": "@dwivedivenkatesh/venkatesh-dwivedi",
+  "version": "1.0.5",
+  "description": "Resume as a package",
+  "main": "index.js",
+  "bin": {
+    "@dwivedivenkatesh/venkatesh-dwivedi": "./index.js"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "venkatesh dwivedi",
+  "license": "ISC"
+}
